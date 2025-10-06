@@ -3,11 +3,12 @@
 ## Dependințe
 
 Veți avea nevoie de biblioteca `ncurses` pentru a rula editorul.
-Cel mai probabil, un pachet cu acest nume se află in repourile oficiale ale
-distribuției voastre:
+
+Pe Ubuntu, încercați:
 
 ```
-$ sudo apt install ncurses
+$ sudo apt update
+$ sudo apt install libncurses5-dev libncursesw5-dev
 ```
 
 ## Build
