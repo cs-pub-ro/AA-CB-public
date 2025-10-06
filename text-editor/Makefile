@@ -1,12 +1,12 @@
 TARGET = editor
 CC = gcc
 CFLAGS = -Wall -Wextra -g
-LDFLAGS = -lncurses
+LDLIBS  = -lncurses
 
 all: $(TARGET)
 
 $(TARGET): main.o
-	$(CC) $(LDFLAGS) $< -o $@
+	$(CC) $^ -o $@ $(LDLIBS)
 
 clean:
 	$(RM) *.o $(TARGET)
